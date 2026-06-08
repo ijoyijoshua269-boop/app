@@ -1,0 +1,278 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f2f6fb;
+  color: #1f2937;
+}
+
+.login-screen,
+.admin-shell {
+  min-height: 100vh;
+}
+
+.login-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 22px 60px rgba(15, 23, 42, 0.12);
+}
+
+.login-card h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+}
+
+.login-card .subtitle {
+  margin: 0 0 24px;
+  color: #475569;
+}
+
+.login-card label {
+  display: block;
+  margin-bottom: 16px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.login-card input,
+.login-card textarea,
+.panel-form input,
+.panel-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.login-card button,
+.panel-form button,
+.chat-form button {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 16px;
+  background: #1d4ed8;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.login-hint {
+  margin-top: 16px;
+  padding: 16px;
+  background: #e2e8f0;
+  border-radius: 12px;
+  color: #0f172a;
+  line-height: 1.6;
+}
+
+.error-message {
+  color: #dc2626;
+  margin-top: 12px;
+}
+
+.admin-shell {
+  width: 100%;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 32px 0;
+  gap: 16px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.topbar p {
+  margin: 6px 0 0;
+  color: #475569;
+}
+
+.logout-button {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: #ef4444;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.analytics-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  padding: 24px 32px 0;
+}
+
+.analytics-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+}
+
+.analytics-card h3 {
+  margin: 0 0 12px;
+  font-size: 15px;
+  color: #334155;
+}
+
+.analytics-card p {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 22px;
+  padding: 24px 32px 32px;
+}
+
+.panel {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+.panel-form label {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.form-message {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.form-message.success {
+  color: #16a34a;
+}
+
+.form-message.error {
+  color: #dc2626;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+thead th {
+  text-align: left;
+  padding: 14px 12px;
+  color: #334155;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+.loan-actions button {
+  margin-right: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 10px;
+}
+
+.loan-actions button:last-child {
+  margin-right: 0;
+  background: #dc2626;
+}
+
+.panel-chat {
+  grid-column: 1 / -1;
+}
+
+.chat-analytics {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.chat-form textarea {
+  resize: vertical;
+}
+
+.messages-panel {
+  margin-top: 18px;
+  display: grid;
+  gap: 12px;
+}
+
+.chat-message {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+}
+
+.chat-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: #475569;
+  font-size: 13px;
+}
+
+.chat-empty {
+  color: #64748b;
+  padding: 20px;
+  background: #eff6ff;
+  border-radius: 16px;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .panel-chat {
+    grid-column: auto;
+  }
+}

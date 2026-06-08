@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pristen Investments - Loan Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="admin-shell">
+      <header class="topbar">
+        <div>
+          <h1>Pristen Investments Limited</h1>
+          <p>Loan management dashboard for administrators.</p>
+        </div>
+        <div class="header-actions">
+          <a class="logout-button" href="/logout">Logout</a>
+        </div>
+      </header>
+
+      <section class="analytics-panel">
+        <article class="analytics-card" id="total-loans-card">
+          <h3>Total Loans</h3>
+          <p id="total-loans">0</p>
+        </article>
+        <article class="analytics-card" id="active-loans-card">
+          <h3>Active Loans</h3>
+          <p id="active-loans">0</p>
+        </article>
+        <article class="analytics-card" id="total-principal-card">
+          <h3>Total Principal</h3>
+          <p id="total-principal">₦0.00</p>
+        </article>
+        <article class="analytics-card" id="chat-messages-card">
+          <h3>Chat Messages</h3>
+          <p id="chat-messages">0</p>
+        </article>
+      </section>
+
+      <main class="dashboard-grid">
+        <section class="panel panel-form">
+          <h2>Create New Loan</h2>
+          <form id="loan-form">
+            <label>
+              Borrower Name
+              <input type="text" name="borrower" required placeholder="Full name" />
+            </label>
+            <label>
+              Loan Amount
+              <input type="number" name="amount" min="1" step="0.01" required placeholder="100000" />
+            </label>
+            <label>
+              Interest Rate (%)
+              <input type="number" name="interestRate" min="0" step="0.01" value="12" required />
+            </label>
+            <label>
+              Term (months)
+              <input type="number" name="termMonths" min="1" value="12" required />
+            </label>
+            <button type="submit">Add Loan</button>
+            <p id="loan-form-message" class="form-message"></p>
+          </form>
+        </section>
+
+        <section class="panel panel-table">
+          <h2>Loan Portfolio</h2>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Borrower</th>
+                  <th>Amount</th>
+                  <th>Rate</th>
+                  <th>Term</th>
+                  <th>Payment</th>
+                  <th>Balance</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="loan-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel panel-chat">
+          <h2>Operations Chat & Analytics</h2>
+          <div class="chat-analytics">
+            <div class="chat-summary">
+              <h3>Chat summary</h3>
+              <p>Use this space to record loan decisions, observations, and analytics notes.</p>
+            </div>
+            <form id="chat-form" class="chat-form">
+              <textarea name="message" rows="4" placeholder="Enter a note or message for the operations log" required></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+          <div class="messages-panel" id="chat-messages-list"></div>
+        </section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

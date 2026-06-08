@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pristen Investments - Admin Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="login-screen">
+      <div class="login-card">
+        <h1>Pristen Investments</h1>
+        <p class="subtitle">Loan Management Admin Portal</p>
+        <form action="/login" method="POST" class="login-form">
+          <label>
+            Email
+            <input type="email" name="email" required placeholder="admin@example.com" />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" required placeholder="Password" />
+          </label>
+          <button type="submit">Sign In</button>
+        </form>
+        <div class="login-hint">
+          <strong>Admin:</strong> ijoyijoshua269@gmail.com<br />
+          <strong>Password:</strong> Pristen@123
+        </div>
+        <div id="errorMessage" class="error-message"></div>
+      </div>
+    </div>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const errorMessage = document.getElementById('errorMessage');
+      if (params.get('error') === 'invalid') {
+        errorMessage.textContent = 'Invalid admin credentials. Please try again.';
+      }
+      if (params.get('error') === 'loginrequired') {
+        errorMessage.textContent = 'Please sign in to access the dashboard.';
+      }
+    </script>
+  </body>
+</html>
